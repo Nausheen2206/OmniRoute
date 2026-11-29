@@ -31,15 +31,6 @@ flowchart LR
     PS --> DB3[(payments_db)]
 ```
 
-## Saga flows
-
-**Happy path**
-
-![Happy path](docs/saga-happy-path.png)
-
-**Failure and compensation**
-
-![Compensation](docs/saga-compensation.png)
 
 ## Tech stack
 
